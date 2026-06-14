@@ -6,14 +6,90 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		323A3AE22F339DF70019DADB /* GeminiKeyBoard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 323A3ADB2F339DF70019DADB /* GeminiKeyBoard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		323A3AEA2F33A0850019DADB /* GoogleGenerativeAI in Frameworks */ = {isa = PBXBuildFile; productRef = 323A3AE92F33A0850019DADB /* GoogleGenerativeAI */; };
+		323A3AF22F33AE160019DADB /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 323A3AF12F33AE150019DADB /* UniformTypeIdentifiers.framework */; };
+		323A3AFE2F33AE160019DADB /* HighEQAction.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 323A3AEF2F33AE150019DADB /* HighEQAction.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		323A3B042F33AF920019DADB /* GoogleGenerativeAI in Frameworks */ = {isa = PBXBuildFile; productRef = 323A3B032F33AF920019DADB /* GoogleGenerativeAI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		323A3AE02F339DF70019DADB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 323A3AC12F339DBC0019DADB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 323A3ADA2F339DF70019DADB;
+			remoteInfo = GeminiKeyBoard;
+		};
+		323A3AFC2F33AE160019DADB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 323A3AC12F339DBC0019DADB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 323A3AEE2F33AE150019DADB;
+			remoteInfo = HighEQAction;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		323A3AE72F339DF70019DADB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				323A3AFE2F33AE160019DADB /* HighEQAction.appex in Embed Foundation Extensions */,
+				323A3AE22F339DF70019DADB /* GeminiKeyBoard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		323A3AC92F339DBC0019DADB /* HighEQKeyboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HighEQKeyboard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		323A3ADB2F339DF70019DADB /* GeminiKeyBoard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GeminiKeyBoard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		323A3AEF2F33AE150019DADB /* HighEQAction.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HighEQAction.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		323A3AF12F33AE150019DADB /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		323A3AE32F339DF70019DADB /* Exceptions for "GeminiKeyBoard" folder in "GeminiKeyBoard" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 323A3ADA2F339DF70019DADB /* GeminiKeyBoard */;
+		};
+		323A3AFF2F33AE160019DADB /* Exceptions for "HighEQAction" folder in "HighEQAction" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 323A3AEE2F33AE150019DADB /* HighEQAction */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		323A3ACB2F339DBC0019DADB /* HighEQKeyboard */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = HighEQKeyboard;
+			sourceTree = "<group>";
+		};
+		323A3ADC2F339DF70019DADB /* GeminiKeyBoard */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				323A3AE32F339DF70019DADB /* Exceptions for "GeminiKeyBoard" folder in "GeminiKeyBoard" target */,
+			);
+			path = GeminiKeyBoard;
+			sourceTree = "<group>";
+		};
+		323A3AF32F33AE160019DADB /* HighEQAction */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				323A3AFF2F33AE160019DADB /* Exceptions for "HighEQAction" folder in "HighEQAction" target */,
+			);
+			path = HighEQAction;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +102,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		323A3AD82F339DF70019DADB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				323A3AEA2F33A0850019DADB /* GoogleGenerativeAI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		323A3AEC2F33AE150019DADB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				323A3AF22F33AE160019DADB /* UniformTypeIdentifiers.framework in Frameworks */,
+				323A3B042F33AF920019DADB /* GoogleGenerativeAI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,6 +126,9 @@
 			isa = PBXGroup;
 			children = (
 				323A3ACB2F339DBC0019DADB /* HighEQKeyboard */,
+				323A3ADC2F339DF70019DADB /* GeminiKeyBoard */,
+				323A3AF32F33AE160019DADB /* HighEQAction */,
+				323A3AF02F33AE150019DADB /* Frameworks */,
 				323A3ACA2F339DBC0019DADB /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +137,18 @@
 			isa = PBXGroup;
 			children = (
 				323A3AC92F339DBC0019DADB /* HighEQKeyboard.app */,
+				323A3ADB2F339DF70019DADB /* GeminiKeyBoard.appex */,
+				323A3AEF2F33AE150019DADB /* HighEQAction.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		323A3AF02F33AE150019DADB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				323A3AF12F33AE150019DADB /* UniformTypeIdentifiers.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +161,13 @@
 				323A3AC52F339DBC0019DADB /* Sources */,
 				323A3AC62F339DBC0019DADB /* Frameworks */,
 				323A3AC72F339DBC0019DADB /* Resources */,
+				323A3AE72F339DF70019DADB /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				323A3AE12F339DF70019DADB /* PBXTargetDependency */,
+				323A3AFD2F33AE160019DADB /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				323A3ACB2F339DBC0019DADB /* HighEQKeyboard */,
@@ -69,6 +178,52 @@
 			productName = HighEQKeyboard;
 			productReference = 323A3AC92F339DBC0019DADB /* HighEQKeyboard.app */;
 			productType = "com.apple.product-type.application";
+		};
+		323A3ADA2F339DF70019DADB /* GeminiKeyBoard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 323A3AE42F339DF70019DADB /* Build configuration list for PBXNativeTarget "GeminiKeyBoard" */;
+			buildPhases = (
+				323A3AD72F339DF70019DADB /* Sources */,
+				323A3AD82F339DF70019DADB /* Frameworks */,
+				323A3AD92F339DF70019DADB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				323A3ADC2F339DF70019DADB /* GeminiKeyBoard */,
+			);
+			name = GeminiKeyBoard;
+			packageProductDependencies = (
+				323A3AE92F33A0850019DADB /* GoogleGenerativeAI */,
+			);
+			productName = GeminiKeyBoard;
+			productReference = 323A3ADB2F339DF70019DADB /* GeminiKeyBoard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		323A3AEE2F33AE150019DADB /* HighEQAction */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 323A3B002F33AE160019DADB /* Build configuration list for PBXNativeTarget "HighEQAction" */;
+			buildPhases = (
+				323A3AEB2F33AE150019DADB /* Sources */,
+				323A3AEC2F33AE150019DADB /* Frameworks */,
+				323A3AED2F33AE150019DADB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				323A3AF32F33AE160019DADB /* HighEQAction */,
+			);
+			name = HighEQAction;
+			packageProductDependencies = (
+				323A3B032F33AF920019DADB /* GoogleGenerativeAI */,
+			);
+			productName = HighEQAction;
+			productReference = 323A3AEF2F33AE150019DADB /* HighEQAction.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -83,6 +238,12 @@
 					323A3AC82F339DBC0019DADB = {
 						CreatedOnToolsVersion = 26.1.1;
 					};
+					323A3ADA2F339DF70019DADB = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					323A3AEE2F33AE150019DADB = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
 				};
 			};
 			buildConfigurationList = 323A3AC42F339DBC0019DADB /* Build configuration list for PBXProject "HighEQKeyboard" */;
@@ -94,18 +255,37 @@
 			);
 			mainGroup = 323A3AC02F339DBC0019DADB;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				323A3AE82F33A0850019DADB /* XCRemoteSwiftPackageReference "generative-ai-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 323A3ACA2F339DBC0019DADB /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				323A3AC82F339DBC0019DADB /* HighEQKeyboard */,
+				323A3ADA2F339DF70019DADB /* GeminiKeyBoard */,
+				323A3AEE2F33AE150019DADB /* HighEQAction */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		323A3AC72F339DBC0019DADB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		323A3AD92F339DF70019DADB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		323A3AED2F33AE150019DADB /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +302,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		323A3AD72F339DF70019DADB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		323A3AEB2F33AE150019DADB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		323A3AE12F339DF70019DADB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 323A3ADA2F339DF70019DADB /* GeminiKeyBoard */;
+			targetProxy = 323A3AE02F339DF70019DADB /* PBXContainerItemProxy */;
+		};
+		323A3AFD2F33AE160019DADB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 323A3AEE2F33AE150019DADB /* HighEQAction */;
+			targetProxy = 323A3AFC2F33AE160019DADB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		323A3AD22F339DBC0019DADB /* Debug */ = {
@@ -246,6 +453,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64C2LQ7Z9W;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
@@ -288,6 +496,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64C2LQ7Z9W;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
@@ -323,6 +532,128 @@
 			};
 			name = Release;
 		};
+		323A3AE52F339DF70019DADB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64C2LQ7Z9W;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GeminiKeyBoard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GeminiKeyBoard;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xicijing.HighEQKeyboard.GeminiKeyBoard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		323A3AE62F339DF70019DADB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64C2LQ7Z9W;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GeminiKeyBoard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GeminiKeyBoard;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xicijing.HighEQKeyboard.GeminiKeyBoard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		323A3B012F33AE160019DADB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64C2LQ7Z9W;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HighEQAction/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HighEQAction;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xicijing.HighEQKeyboard.HighEQAction;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		323A3B022F33AE160019DADB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64C2LQ7Z9W;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HighEQAction/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HighEQAction;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xicijing.HighEQKeyboard.HighEQAction;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -344,7 +675,49 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		323A3AE42F339DF70019DADB /* Build configuration list for PBXNativeTarget "GeminiKeyBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				323A3AE52F339DF70019DADB /* Debug */,
+				323A3AE62F339DF70019DADB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		323A3B002F33AE160019DADB /* Build configuration list for PBXNativeTarget "HighEQAction" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				323A3B012F33AE160019DADB /* Debug */,
+				323A3B022F33AE160019DADB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		323A3AE82F33A0850019DADB /* XCRemoteSwiftPackageReference "generative-ai-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/generative-ai-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.5.6;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		323A3AE92F33A0850019DADB /* GoogleGenerativeAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 323A3AE82F33A0850019DADB /* XCRemoteSwiftPackageReference "generative-ai-swift" */;
+			productName = GoogleGenerativeAI;
+		};
+		323A3B032F33AF920019DADB /* GoogleGenerativeAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 323A3AE82F33A0850019DADB /* XCRemoteSwiftPackageReference "generative-ai-swift" */;
+			productName = GoogleGenerativeAI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 323A3AC12F339DBC0019DADB /* Project object */;
 }
